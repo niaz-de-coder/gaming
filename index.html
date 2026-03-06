@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Cybercore - Next Gen Gaming</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#0db9f2",
+                        "secondary": "#ff00ff",
+                        "background-dark": "#05080a",
+                        "card-dark": "#0c1418",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        :root {
+            --neon-cyan: #0db9f2;
+            --neon-magenta: #ff00ff;
+        }
+        .neon-border-cyan {
+            box-shadow: 0 0 10px rgba(13, 185, 242, 0.3), inset 0 0 5px rgba(13, 185, 242, 0.2);
+            border: 1px solid rgba(13, 185, 242, 0.4);
+        }
+        .neon-border-magenta {
+            box-shadow: 0 0 10px rgba(255, 0, 255, 0.3), inset 0 0 5px rgba(255, 0, 255, 0.2);
+            border: 1px solid rgba(255, 0, 255, 0.4);
+        }
+        .neon-text-cyan {
+            text-shadow: 0 0 8px rgba(13, 185, 242, 0.6);
+        }
+        .glass-nav {
+            background: rgba(5, 8, 10, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .safe-area-bottom {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+        body {
+            background-color: #05080a;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-display text-slate-100 overflow-x-hidden">
+<nav class="fixed top-0 left-0 right-0 z-[100] glass-nav border-b border-primary/20">
+<div class="flex items-center justify-between px-6 py-4 max-w-md mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl">terminal</span>
+<span class="text-xl font-bold tracking-tighter uppercase neon-text-cyan">Cybercore</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-secondary">bolt</span>
+<button class="bg-primary/10 text-primary p-2 rounded-lg border border-primary/30">
+<span class="material-symbols-outlined text-xl">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<section class="relative pt-20 pb-10 px-4">
+<div class="relative overflow-hidden rounded-2xl aspect-[10/14] flex flex-col items-center justify-end p-8 text-center" style="background-image: linear-gradient(to top, #05080a 5%, rgba(5, 8, 10, 0.2) 50%, rgba(13, 185, 242, 0.1) 100%), url('https://lh3.googleusercontent.com/aida-public/AB6AXuCINJ5xsuqCIFNaUkzO_UU4tplH7jYLcuRjUZNZ2ZIe3HtUnxX42RU9S14PsdMcnzVsIfYg1QnHjp-8RuQUin8wDSkS36f7BeZWv76K0g09ut1U17FTcAfrnOHCshIqWhqMU-78KvLSJnuQo10l58AczLCRWPGq9ExgSOtPnpEh1Uc_WmAsDuNo_okfegYAat_ehG21HqPc9601yFwimlPjxakYL7R2KjbQqbGc5lEomiI4A_OCHQya_kG9SKnsGzUgBQE2pua9bHg'); background-size: cover; background-position: center;">
+<div class="z-10 w-full">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/20 border border-primary/40 rounded-full mb-4">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-primary">System Online</span>
+</div>
+<h1 class="text-4xl font-black leading-tight tracking-tighter uppercase italic mb-4">
+                    Enter the Next <span class="text-primary neon-text-cyan">Generation</span> of Gaming
+                </h1>
+<p class="text-slate-400 text-sm mb-8 max-w-[280px] mx-auto">
+                    Immersion redefined. Join millions in the ultimate neon-lit metaverse.
+                </p>
+<div class="flex flex-col gap-3">
+<button class="w-full bg-primary text-background-dark font-black py-4 rounded-xl flex items-center justify-center gap-2 shadow-[0_0_20px_rgba(13,185,242,0.4)]">
+<span class="material-symbols-outlined font-bold">play_arrow</span>
+                        PLAY NOW
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 py-10">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-xl font-black uppercase italic tracking-wider border-l-4 border-secondary pl-3">Featured Games</h2>
+<span class="text-xs text-primary font-bold uppercase tracking-widest">All Ops</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="group">
+<div class="relative aspect-[3/4] rounded-xl overflow-hidden mb-3 neon-border-cyan">
+<img alt="Neon Rush" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCkGBA99SgFDfwbiCiFQBZfzGRwIu7reG7wEpTKbiL8wxTgQ6GCaeZCIYkRZS1qGQY_JJpMyxhxReFazqswbGB4YVty4WF1x9MA_FKfDPkHzQDRWTK3WECOE4bQzsATGQOmk2fqmAYAjryY-qru1Z8tA1kfH_p8VZ1vCf2eYxQUpaCaLsKEfv6mFzPB9uWaEXrwo-LwjaejNjI7I-YXVIeFUc5b2nIakqcncFPygGvBYpwLJ2Etq6AIzI4F-9xMEpxGgmnjhwxnqWI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent"></div>
+<div class="absolute top-2 left-2 bg-secondary px-2 py-0.5 rounded text-[10px] font-black italic">ULTRA</div>
+</div>
+<h3 class="font-bold text-sm uppercase">Neon Rush</h3>
+<p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest">Racing • 2077</p>
+</div>
+<div class="group">
+<div class="relative aspect-[3/4] rounded-xl overflow-hidden mb-3 neon-border-magenta">
+<img alt="Steel Soul" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiVKpUAFKlDsz-kwEdV_xeq9TcFLvBtY9usoF4Nz1aq04kUcH9fcOR-MkaaYDhgSfjf8TvQM9vLZXH8TaYmwGWBHcnomBnmGACwUO577OX90anWy3I_C0WdmqxSM7PVJvCxHDTPClnpvv2Mt8xK42_9Ir5aAJm2lUqMdxDJF2HLpst1jwfBNEgjw1qz7WQ4r1BsK8-SqesQ2ICr8t2PMXNpz0DEsX-J6tHZPOYFllTL68-XYxmd543ns2VhSn0ftcc_oKjH_jWjr4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/80 via-transparent to-transparent"></div>
+<div class="absolute top-2 left-2 bg-primary px-2 py-0.5 rounded text-[10px] font-black text-background-dark italic">POPULAR</div>
+</div>
+<h3 class="font-bold text-sm uppercase">Steel Soul</h3>
+<p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest">RPG • Mecha</p>
+</div>
+<div class="group col-span-2 mt-2">
+<div class="relative h-48 rounded-xl overflow-hidden mb-3 neon-border-cyan">
+<img alt="Void Star" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9knYE96nSAvg1KM8JsFSYiMaBRW4MmTIYFdA_fWioa2jYAZmKa8MX7jaPu6BUInQSVlxaWyo02G1n-2R6MtsWMZtL8tLjjujTmh1ZC75LgJzu93Nrhtbz10waZ3vvQHngX4NPS9bktnbDa8r5TMZr3dypztY_7NKXPGIuwB_2NmQTmjDk6iQ8C53Y-SDeFsbNHqFK1QsYyRxiq_eU-KEk6ftD7lZEZe69SuafwJaHTGCBxvUUTzUjll1idXueqATdNxM5VYxb6qY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<h3 class="font-black text-lg uppercase italic">Void Star</h3>
+<p class="text-xs text-primary font-bold uppercase tracking-widest">Exploration • Combat</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 py-10 bg-card-dark/40">
+<h2 class="text-xl font-black uppercase italic tracking-wider mb-8 text-center">Core Features</h2>
+<div class="grid grid-cols-1 gap-6">
+<div class="flex items-center gap-5 p-5 bg-card-dark border border-slate-800 rounded-2xl">
+<div class="w-14 h-14 shrink-0 rounded-xl bg-primary/10 flex items-center justify-center border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl">speed</span>
+</div>
+<div>
+<h4 class="font-bold text-base uppercase">Neural Sync</h4>
+<p class="text-xs text-slate-500 mt-1">Zero-latency connection via satellite nodes.</p>
+</div>
+</div>
+<div class="flex items-center gap-5 p-5 bg-card-dark border border-slate-800 rounded-2xl">
+<div class="w-14 h-14 shrink-0 rounded-xl bg-secondary/10 flex items-center justify-center border border-secondary/30">
+<span class="material-symbols-outlined text-secondary text-3xl">security</span>
+</div>
+<div>
+<h4 class="font-bold text-base uppercase">Encrypted ID</h4>
+<p class="text-xs text-slate-500 mt-1">Blockchain-backed security for your digital assets.</p>
+</div>
+</div>
+<div class="flex items-center gap-5 p-5 bg-card-dark border border-slate-800 rounded-2xl">
+<div class="w-14 h-14 shrink-0 rounded-xl bg-white/5 flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-white text-3xl">hub</span>
+</div>
+<div>
+<h4 class="font-bold text-base uppercase">Cross-Platform</h4>
+<p class="text-xs text-slate-500 mt-1">Play anywhere from mobile to neural links.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="px-6 py-16">
+<div class="grid grid-cols-2 gap-4">
+<div class="p-6 bg-gradient-to-br from-primary/5 to-transparent border border-primary/20 rounded-2xl text-center">
+<div class="text-2xl font-black text-primary mb-1">2.4M</div>
+<div class="text-[10px] font-bold uppercase tracking-tighter text-slate-400">Active Pilots</div>
+</div>
+<div class="p-6 bg-gradient-to-br from-secondary/5 to-transparent border border-secondary/20 rounded-2xl text-center">
+<div class="text-2xl font-black text-secondary mb-1">150+</div>
+<div class="text-[10px] font-bold uppercase tracking-tighter text-slate-400">World Sectors</div>
+</div>
+<div class="col-span-2 p-6 bg-white/5 border border-white/10 rounded-2xl flex items-center justify-between">
+<div>
+<div class="text-2xl font-black text-white">99.9%</div>
+<div class="text-[10px] font-bold uppercase tracking-tighter text-slate-400">Uptime Reliability</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 text-4xl">cloud_done</span>
+</div>
+</div>
+</section>
+<section class="px-6 py-10">
+<div class="relative p-8 rounded-3xl overflow-hidden bg-primary text-background-dark text-center">
+<div class="relative z-10">
+<h2 class="text-3xl font-black uppercase italic mb-2">Ready to Login?</h2>
+<p class="text-sm font-bold opacity-80 mb-6">Access the neural grid today.</p>
+<button class="w-full bg-background-dark text-white font-black py-4 rounded-xl uppercase tracking-widest text-sm">
+                    Initialize Connection
+                </button>
+</div>
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-white/20 blur-3xl rounded-full"></div>
+<div class="absolute -bottom-10 -left-10 w-40 h-40 bg-secondary/30 blur-3xl rounded-full"></div>
+</div>
+</section>
+<footer class="px-6 pt-12 pb-24 bg-background-dark border-t border-slate-800">
+<div class="max-w-md mx-auto">
+<div class="flex items-center gap-2 mb-8">
+<span class="material-symbols-outlined text-primary text-3xl">terminal</span>
+<span class="text-xl font-bold tracking-tighter uppercase">Cybercore</span>
+</div>
+<div class="mb-10">
+<h4 class="text-xs font-black uppercase tracking-[0.2em] mb-4 text-slate-500">The Bulletin</h4>
+<div class="flex gap-2">
+<input class="flex-1 bg-slate-900 border-slate-700 rounded-lg text-xs font-bold p-3 focus:ring-1 focus:ring-primary focus:border-primary" placeholder="NEURAL-MAIL@DATA.NET" type="email"/>
+<button class="bg-primary/20 text-primary border border-primary/30 px-4 rounded-lg">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 mb-10">
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">language</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">forum</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined">podcasts</span></a>
+</div>
+<p class="text-[10px] text-slate-600 font-bold uppercase tracking-widest leading-loose">
+                © 2077 Cybercore Neural Systems.<br/>
+                Unauthorized access is strictly monitored.
+            </p>
+</div>
+</footer>
+<div class="fixed bottom-0 left-0 right-0 z-[100] glass-nav border-t border-primary/20 safe-area-bottom">
+<div class="flex gap-2 px-6 pb-4 pt-2 max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined text-[26px] fill-current">home</span>
+<p class="text-[9px] font-bold uppercase tracking-widest">Nexus</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">grid_view</span>
+<p class="text-[9px] font-bold uppercase tracking-widest">Games</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">trophy</span>
+<p class="text-[9px] font-bold uppercase tracking-widest">Ranks</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined text-[26px]">settings</span>
+<p class="text-[9px] font-bold uppercase tracking-widest">Core</p>
+</a>
+</div>
+</div>
+
+</body></html>
